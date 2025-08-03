@@ -1,0 +1,7 @@
+{
+  "name": "AI Meeting Note Assistant",
+  "description": "Upload your meeting audio or video files to get instant summaries, key highlights, and actionable items, all powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
